@@ -1,4 +1,4 @@
-> O Cartola FC passou, nós ficamos! (Henrique Gomide)
+# 🎩 CaRtola FC: Ciência de Dados e Futebol desde 2014 até 2026
 
 # 🎩 CaRtola FC: Ciência de Dados e Futebol desde 2014 até 2026
 
